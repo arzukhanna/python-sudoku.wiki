@@ -7,6 +7,7 @@ In enterprises, logging is used to:
 2. Help diagnose problems in an environment
 3. Trace activity (E.g., transactions across many services)
 
+
 ## Logging Levels 
 
 Levels are used for identifying the severity of an event. There are six logging levels:
@@ -19,6 +20,7 @@ Levels are used for identifying the severity of an event. There are six logging 
 
 INFO level is often set as the default level. This program predominantly uses the 
 debug level.
+
 
 ## Properties used:
 
@@ -44,6 +46,7 @@ Source: [log.properties](log.properties)
   * `format=%(asctime)s:%(levelname)s:%(message)s`
   * Specifies format of output. Used for both file and console handling.
 
+
 ## Set-up in Main Program
 
 ```python 
@@ -55,6 +58,7 @@ logger = logging.getLogger()
 if verbose:
     logger.setLevel(logging.DEBUG)
 ```
+
 
 ## Set-up in Lib Program
 
