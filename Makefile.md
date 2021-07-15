@@ -3,6 +3,7 @@ used specifies the virtual environment set-up process which can be accessed usin
 automatically run when the `make` command is run.
 
 Source: [Make Guidelines](https://interrupt.memfault.com/blog/gnu-make-guidelines#when-to-choose-make)
+Makefile: [Makefile](Makefile)
 
 ### Make Components
 
