@@ -29,8 +29,8 @@
 
 ## Pipelines
 
-A pipeline is declared using a YAML file, [.python.yml](.github/workflows/python.yml) 
-which is stored in directory, [.github/workflows/](.github/workflows).
+A pipeline is declared using a YAML file, [.python.yml](https://github.com/arzukhanna/sudoku-python/tree/4-duplicate-project-on-github/.github/workflows) 
+which is stored in directory, [.github/workflows/](https://github.com/arzukhanna/sudoku-python/tree/4-duplicate-project-on-github/.github/workflows).
 
 ### Workflow Commands 
 
