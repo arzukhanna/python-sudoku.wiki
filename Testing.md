@@ -29,8 +29,7 @@ range of relevant inputs. To use this, a list of valid and invalid inputs need t
 be declared and stored in a variable from which the hypothesis tests generate a 
 random sample to test correctness of code.
 
-#### `@given`
-A decorator that takes a test function and turns it into a parametrized one which, 
+`@given` is a decorator that takes a test function and turns it into a parametrized one which, 
 when called, runs the test over a wide range data matching the specified data type.
 * `sets` ensures that only one of each value in the specified range is used to 
 generate the random test.
