@@ -1,5 +1,3 @@
-## GitLab Pipelines
-
 A pipeline is declared using a YAML file, [.gitlab-ci.yml](.gitlab-ci.yml).
 
 A pipeline is comprised of:
