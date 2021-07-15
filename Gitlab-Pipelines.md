@@ -1,4 +1,4 @@
-A pipeline is declared using a YAML file, [.gitlab-ci.yml](.gitlab-ci.yml).
+A pipeline is declared using a YAML file, [.gitlab-ci.yml](sudoku-python/.gitlab-ci.yml).
 
 A pipeline is comprised of:
 
