@@ -37,7 +37,6 @@ generate the random test.
 * `sampled_from` specifies the list from which the values are randomly being chosen 
 from (initialised beforehand).
 
-
 Example:
 ```python
 VALID_SUDOKU_VALUES = list(range(1, 10))
