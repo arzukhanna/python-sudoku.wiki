@@ -1,22 +1,22 @@
 ## Set-up remote 
 
-* Rename current Gitlab remote
+1. Rename current Gitlab remote
   ```bash
   $ git remote rename origin gitlab
   ```
 
-* Update Git to add new remote to GitHub: 
+2. Update Git to add new remote to GitHub: 
   ```bash
   $ git remote add github git@github.com:arzukhanna/sudoku-python.git
   ```
 
-* Force push main branch from GitLab to GitHub
+3. Force push main branch from GitLab to GitHub
   ```bash
   $ git checkout main
   $ git push -fu github main
   ```
   
-* Push develop and feature branch from GitLab to GitHub
+4. Push develop and feature branch from GitLab to GitHub
   ```bash
   $ git checkout develop
   $ git push -u github develop
@@ -24,7 +24,7 @@
   $ git push -u github feature
   ```
 
-* In GitHub, protect develop and main branches. These are long-lived and 
+5. In GitHub, protect develop and main branches. These are long-lived and 
   should be "protected". ( Settings > Branches)
 
 ## Pipelines
