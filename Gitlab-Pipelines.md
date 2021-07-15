@@ -1,4 +1,4 @@
-A pipeline is declared using a YAML file, [.gitlab-ci.yml](sudoku-python/.gitlab-ci.yml).
+A pipeline is declared using a YAML file, [.gitlab-ci.yml](https://github.com/arzukhanna/sudoku-python/blob/4-duplicate-project-on-github/.gitlab-ci.yml).
 
 A pipeline is comprised of:
 
@@ -7,7 +7,7 @@ A pipeline is comprised of:
 
 To configuring a pipeline:
 
-* Add a YAML file called [.gitlab-ci.yml](.gitlab-ci.yml) to the project.
+* Add a YAML file called [.gitlab-ci.yml](https://github.com/arzukhanna/sudoku-python/blob/4-duplicate-project-on-github/.gitlab-ci.yml) to the project.
 * The YAML file will dictate the structure, and order of execution of the pipeline.
 * When a `push` is made to the `origin` and GitLab finds a `.gitlab-ci.yml` file inside the repository root a Pipeline
   starts building automatically.
