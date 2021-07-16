@@ -1,1 +1,0 @@
-[Requirements](https://github.com/arzukhanna/sudoku-python/blob/develop/requirements.txt)
