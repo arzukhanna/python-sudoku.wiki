@@ -5,7 +5,7 @@ This wiki describes the implementation a python program that solves
 
 ### How to Play
 
-Every sudoku puzzle involves a 9×9 grid of squares subdivided into 3×3 boxes - so there are 81 cells in total.
+Every sudoku puzzle involves a 9×9 grid of squares subdivided into 3×3 boxes.
 In the beginning, some cells are filled in and these must be used to solve the cells that are blank.
 When the puzzle is completed each cell contains exactly one number in the range 1 to 9.
 
