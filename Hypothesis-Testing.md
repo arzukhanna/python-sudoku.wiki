@@ -1,5 +1,3 @@
-## Hypothesis Testing 
-
 A type of property-based testing that verifies the program code using a large 
 range of relevant inputs. To use this, a list of valid and invalid inputs need to 
 be declared and stored in a variable from which the hypothesis tests generate a 
