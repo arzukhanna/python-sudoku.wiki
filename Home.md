@@ -5,7 +5,7 @@ This wiki describes the implementation a python program that solves
 
 ### Example Sudoku Puzzle
 
-![sudoku-puzzle](https://sandiway.arizona.edu/sudoku/wildcatjan17p.gif)
+![sudoku-puzzle](https://sandiway.arizona.edu/sudoku/wildcatjan17p.gif) ![sudoku-solution](https://sandiway.arizona.edu/sudoku/wildcatjan17.gif)
 
 ### Sudoku Puzzle Solution
 
